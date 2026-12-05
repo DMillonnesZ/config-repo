@@ -1,0 +1,13 @@
+server:
+  port: 9093
+
+spring:
+  datasource:
+    url: jdbc:mariadb://servidor:3306/bd_producto_prod
+    username: root
+    password:
+  jpa:
+    show-sql: false
+
+empresa:
+  ambiente: produccion
